@@ -756,7 +756,7 @@
       <a href="#advantages" data-i18n="nav.advantages">Why Me</a>
       <a href="#testimonials" data-i18n="nav.testimonials">Reviews</a>
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
-      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <a href="/contact.html" data-i18n="nav.contact">Contact</a>
     </div>
     <div class="lang-switch" role="group" aria-label="Language switcher">
       <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
@@ -782,7 +782,7 @@
         <a href="#advantages" data-i18n="nav.advantages">Why Me</a>
         <a href="#testimonials" data-i18n="nav.testimonials">Reviews</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
-        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a href="/contact.html" data-i18n="nav.contact">Contact</a>
         <div class="mobile-lang-switch">
           <h4 data-i18n="nav.language">Language</h4>
           <div class="mobile-lang-buttons">
@@ -811,13 +811,14 @@
         <div class="hero-badge" data-i18n="hero.badge">📍 Монтевидео • Онлайн по всему миру</div>
         <h1 data-i18n="hero.title">Репетитор английского и русского языка — Юлия</h1>
         <p class="hero-sub" data-i18n="about.p2">Преподаю английский как иностранный (EFL) и русский как иностранный (RFL) для всех уровней — онлайн и очно. Моя цель — помочь вам говорить естественно, уверенно и с удовольствием.</p>
+        <p class="hero-expanded" style="margin-top:0.9rem; font-size:0.95rem; opacity:0.95;">Years teaching: X — <em>Please replace X with real years of experience.</em></p>
         <div class="hero-highlights">
           <div class="hero-pill" data-i18n="hero.feature1">🎓 Опытный преподаватель</div>
           <div class="hero-pill" data-i18n="hero.feature2">💻 Английский для IT & Релокации</div>
           <div class="hero-pill" data-i18n="hero.feature3">🗣️ Разговорная практика с 1 урока</div>
         </div>
         <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary" data-i18n="hero.btn.contact">Связаться со мной</a>
+          <a href="/contact.html" class="btn btn-primary" role="button" aria-label="Book a free trial — Забронировать бесплатный урок">Book a free trial — Забронировать бесплатный урок</a>
           <a href="#club" class="btn btn-secondary" data-i18n="hero.btn.club">Разговорный клуб</a>
         </div>
       </div>
@@ -963,6 +964,7 @@
 
     <section id="testimonials" class="section">
       <h2 data-i18n="testimonials.title">Student Reviews</h2>
+      <p class="section-lead" style="text-align:center; margin-bottom:1rem;">Book a free trial lesson — limited slots. Забронируйте бесплатный пробный урок — мест ограничено. <a href="/contact.html" class="btn btn-primary" role="button" aria-label="Book a free trial">Book a free trial</a></p>
       <div class="testimonials-scroll">
         <article class="testimonial-card">
           <strong data-i18n="testimonials.s1.name">Mikhail</strong>
@@ -1036,6 +1038,10 @@
   <a href="https://wa.me/59899485044" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
     aria-label="WhatsApp">💬</a>
 
+  <section class="section" style="text-align:center; padding:2rem 1.5rem; background:linear-gradient(180deg, rgba(15,118,110,0.05), transparent);">
+    <h2 style="color:var(--primary-dark); margin-bottom:0.5rem;">Ready to start?</h2>
+    <p style="color:var(--text-muted); margin-bottom:1rem;">Book a free trial lesson — limited slots. <a href="/contact.html" class="btn btn-primary" role="button" aria-label="Book a free trial">Book a free trial</a></p>
+  </section>
   <footer class="footer">
     <p data-i18n="footer.text">&copy; 2026 Julia — English &amp; Russian Teacher, Montevideo, Uruguay</p>
   </footer>
@@ -1412,6 +1418,25 @@
         document.body.classList.remove('menu-open');
       });
     });
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Julia — English & Russian lessons",
+    "description": "Online and in-person English and Russian lessons. Book a free trial lesson.",
+    "url": "https://juliaenglish.vercel.app/contact.html",
+    "provider": {
+      "@type": "Person",
+      "name": "Julia Pokonechnykh",
+      "url": "https://juliaenglish.vercel.app/"
+    },
+    "sameAs": [
+      "https://t.me/Julia_Pokonechnykh",
+      "https://www.instagram.com/do.you.speak.english/"
+    ]
+  }
   </script>
 
 </body>
