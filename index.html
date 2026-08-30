@@ -6,9 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Репетитор английского языка онлайн — Юлия | Уроки для IT и релокации</title>
   <meta name="description"
-    content="Опытный репетитор английского языка для взрослых и IT-специалистов. Индивидуальные онлайн-уроки, подготовка к международным собеседованиям и разговорный клуб. Удобный график для Европы и СНГ." />
+    content="Опытный репетитор английского языка для взрослых и IT-специалистов. Индивидуальные онлайн-уроки, подготовка к интервью и экзаменам.">
   <meta name="keywords"
-    content="репетитор английского онлайн, английский для айтишников, английский для IT собеседования, Julia English Club, курсы английского онлайн, английский язык экспаты" />
+    content="репетитор английского онлайн, английский для айтишников, английский для IT собеседования, Julia English Club">
   <meta name="robots" content="index, follow" />
   <meta name="author" content="Julia Pokonechnykh" />
   <meta name="yandex-verification" content="7539b21941fb0fca" />
@@ -221,41 +221,70 @@
       transform: translateY(-2px);
     }
 
-    .whatsapp-float {
-      position: fixed;
-      bottom: 1.5rem;
-      right: 1.5rem;
-      z-index: 999;
-      background: #25D366;
+    .cta-banner {
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+      padding: 2rem 1.5rem;
+      margin: 0 1.5rem;
+      border-radius: var(--radius);
+      text-align: center;
       color: #fff;
-      width: 60px;
-      height: 60px;
-      border-radius: 50%;
+      box-shadow: 0 10px 40px rgba(217, 119, 6, 0.3);
+      max-width: 1100px;
+      margin-left: auto;
+      margin-right: auto;
+      position: relative;
+      z-index: 50;
+      transform: translateY(-2rem);
+    }
+
+    .cta-banner h2 {
+      font-size: clamp(1.3rem, 3vw, 1.8rem);
+      margin-bottom: 0.5rem;
+      font-weight: 800;
+    }
+
+    .cta-banner p {
+      font-size: 1rem;
+      opacity: 0.95;
+      margin-bottom: 1.5rem;
+      line-height: 1.5;
+    }
+
+    .cta-banner-actions {
       display: flex;
-      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
       justify-content: center;
-      font-size: 1.75rem;
-      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+      align-items: center;
+    }
+
+    .cta-banner-actions a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #fff;
+      color: #d97706;
+      padding: 0.9rem 1.8rem;
+      border-radius: 999px;
       text-decoration: none;
+      font-weight: 700;
       transition: transform 0.2s, box-shadow 0.2s;
-      animation: wa-pulse 2.5s infinite;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
     }
 
-    .whatsapp-float:hover {
-      transform: scale(1.12);
-      box-shadow: 0 6px 28px rgba(37, 211, 102, 0.65);
+    .cta-banner-actions a:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
     }
 
-    @keyframes wa-pulse {
-
-      0%,
-      100% {
-        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
-      }
-
-      50% {
-        box-shadow: 0 4px 32px rgba(37, 211, 102, 0.8);
-      }
+    .cta-discount {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(6px);
+      padding: 0.8rem 1.2rem;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      font-size: 0.95rem;
+      font-weight: 700;
     }
 
     .desktop-nav {
@@ -728,6 +757,20 @@
       .section {
         padding: 2.5rem 1rem;
       }
+
+      .cta-banner {
+        margin: 0 1rem;
+      }
+
+      .cta-banner-actions {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .cta-banner-actions a {
+        width: 100%;
+        justify-content: center;
+      }
     }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2308793789655034"
@@ -810,19 +853,38 @@
       <div class="hero-text-col">
         <div class="hero-badge" data-i18n="hero.badge">📍 Монтевидео • Онлайн по всему миру</div>
         <h1 data-i18n="hero.title">Репетитор английского и русского языка — Юлия</h1>
-        <p class="hero-sub" data-i18n="about.p2">Преподаю английский как иностранный (EFL) и русский как иностранный (RFL) для всех уровней — онлайн и очно. Моя цель — помочь вам говорить естественно, уверенно и с удовольствием.</p>
+        <p class="hero-sub" data-i18n="about.p2">Преподаю английский как иностранный (EFL) и русский как иностранный (RFL) для всех уровней. Индивидуальные уроки онлайн и офлайн в Монтевидео.</p>
         <div class="hero-highlights">
           <div class="hero-pill" data-i18n="hero.feature1">🎓 Опытный преподаватель</div>
           <div class="hero-pill" data-i18n="hero.feature2">💻 Английский для IT & Релокации</div>
           <div class="hero-pill" data-i18n="hero.feature3">🗣️ Разговорная практика с 1 урока</div>
         </div>
         <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary" data-i18n="hero.btn.contact">Связаться со мной</a>
+          <a href="https://wa.me/59899485044?text=Привет%20Юля%20👋%20Хочу%20начать%20уроки%20английского!" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-i18n="hero.btn.whatsapp">💬 Написать в WhatsApp</a>
           <a href="#club" class="btn btn-secondary" data-i18n="hero.btn.club">Разговорный клуб</a>
         </div>
       </div>
     </div>
   </header>
+
+  <section class="cta-banner">
+    <h2>🎁 Напиши прямо сейчас и получи скидку 20% на первый абонимент</h2>
+    <p>Предложение ограничено! Выбери удобный мессенджер и пообщаемся о твоих целях</p>
+    <div class="cta-banner-actions">
+      <a href="https://wa.me/59899485044?text=Привет%20Юля%20👋%20Хочу%20учиться%20английскому%20и%20получить%20скидку!" target="_blank" rel="noopener noreferrer">
+        💬 WhatsApp
+      </a>
+      <a href="https://www.instagram.com/do.you.speak.english/" target="_blank" rel="noopener noreferrer">
+        📸 Instagram
+      </a>
+      <a href="https://t.me/Julia_Pokonechnykh" target="_blank" rel="noopener noreferrer">
+        📱 Telegram
+      </a>
+      <div class="cta-discount">
+        ⚡ -20% на первый абонимент
+      </div>
+    </div>
+  </section>
 
   <main>
 
@@ -832,7 +894,7 @@
       <div class="subjects">
         <article class="subject-card">
           <h3 data-i18n="teaching.english.title">🇬🇧 Английский для IT и жизни (EFL)</h3>
-          <p data-i18n="teaching.english.p">Разговорный английский для работы, прохождения собеседований в зарубежные компании, созвонов и путешествий. Коммуникативный метод — говорим с первого дня.</p>
+          <p data-i18n="teaching.english.p">Разговорный английский для работы, прохождения собеседований в зарубежные компании, подготовки к экзаменам и повседневного общения.</p>
         </article>
         <article class="subject-card">
           <h3 data-i18n="teaching.russian.title">🇷🇺 Russian</h3>
@@ -872,7 +934,7 @@
       <h2 data-i18n="club.title">English Conversation Club</h2>
       <p class="section-lead" data-i18n="club.lead">Launching soon — online and offline in Montevideo</p>
       <div class="club-box">
-        <p data-i18n="club.intro">Запускаю <strong>разговорный клуб</strong> для тех, кому нужно больше практики языка. <strong>Внимание: занятия проходят в ваше дневное и обеденное время (с 12:00 до 16:00 по Минску/Москве/Тбилиси/Лимасолу), что идеально подходит для совмещения с работой!</strong></p>
+        <p data-i18n="club.intro">Запускаю <strong>разговорный клуб</strong> для тех, кому нужно больше практики языка. <strong>Внимание:</strong> уроки клуба отличаются от индивидуальных. Это групповая практика в дружеской атмосфере!</p>
         <div class="club-formats">
           <div class="club-format">
             <h3 data-i18n="club.online.title">💻 Online Club</h3>
@@ -967,19 +1029,19 @@
         <article class="testimonial-card">
           <strong data-i18n="testimonials.s1.name">Mikhail</strong>
           <span data-i18n="testimonials.s1.level"> — A2 → B1</span>
-          <p class="testimonial-text" data-i18n="testimonials.s1.text">"I used to understand maybe 60% of English articles and guess the rest. After three months with Julia I'm at 90%+ and finally stopped being scared of English docs at work."</p>
+          <p class="testimonial-text" data-i18n="testimonials.s1.text">"I used to understand maybe 60% of English articles and guess the rest. After three months with Julia I'm at 90%+ and finally stopped second-guessing myself."</p>
           <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
         </article>
         <article class="testimonial-card">
           <strong data-i18n="testimonials.s2.name">Karina</strong>
           <span data-i18n="testimonials.s2.level"> — A1 → A2</span>
-          <p class="testimonial-text" data-i18n="testimonials.s2.text">"When someone spoke English to me I just nodded and smiled, understanding nothing lol. Now I actually get the meaning and can reply. Julia explains things so they click right away."</p>
+          <p class="testimonial-text" data-i18n="testimonials.s2.text">"When someone spoke English to me I just nodded and smiled, understanding nothing lol. Now I actually get the meaning and can reply with confidence."</p>
           <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
         </article>
         <article class="testimonial-card">
           <strong data-i18n="testimonials.s3.name">Dima</strong>
           <span data-i18n="testimonials.s3.level"> — B1</span>
-          <p class="testimonial-text" data-i18n="testimonials.s3.text">"Was preparing for a technical interview at a foreign company. Julia drilled me through every conversation scenario. Result: got the offer. Recommend without reservations."</p>
+          <p class="testimonial-text" data-i18n="testimonials.s3.text">"Was preparing for a technical interview at a foreign company. Julia drilled me through every conversation scenario. Result: got the job."</p>
           <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
         </article>
       </div>
@@ -999,421 +1061,49 @@
             are available online and offline.</p>
         </details>
         <details class="faq-item">
-          <summary data-i18n="faq.q3">How do I join the conversation club?</summary>
-          <p data-i18n="faq.a3">The English conversation club is launching soon with online and offline sessions. Follow
-            me on Instagram or Telegram for schedule and registration details.</p>
+          <summary data-i18n="faq.q3">What level are your lessons?</summary>
+          <p data-i18n="faq.a3">I teach A1, A2, B1, and B2 levels. After an initial assessment, we'll define your level and create a tailored learning plan.</p>
         </details>
         <details class="faq-item">
-          <summary data-i18n="faq.q4">What levels do you accept?</summary>
-          <p data-i18n="faq.a4">I work with beginners through upper-intermediate learners (A1–B2), both adults and
-            teenagers from 14 years old.</p>
+          <summary data-i18n="faq.q4">How much does a lesson cost?</summary>
+          <p data-i18n="faq.a4">Pricing varies based on your package (single lessons vs. subscription discounts). Message me on WhatsApp, Instagram, or Telegram for current rates and special offers.</p>
         </details>
         <details class="faq-item">
-          <summary data-i18n="faq.q5">How can I book a lesson?</summary>
-          <p data-i18n="faq.a5">Feel free to reach out in any way that's convenient for you — all contact options are
-            available in the Contacts section below.</p>
+          <summary data-i18n="faq.q5">Can I cancel or reschedule?</summary>
+          <p data-i18n="faq.a5">Yes, full flexibility. I understand life happens. Let me know as soon as you can, and we'll find a new time.</p>
         </details>
       </div>
     </section>
 
-    <section id="contact" class="section">
-      <div class="contact">
-        <h2 data-i18n="contact.title">Let's Start Learning!</h2>
-        <p data-i18n="contact.p1">Ready to start English or Russian lessons? Reach out — I'll be happy to help!</p>
-        <div class="social-links">
-          <a href="https://wa.me/59899485044" target="_blank" rel="noopener noreferrer" data-i18n="contact.whatsapp">💬
-            WhatsApp</a>
-          <a href="https://t.me/Julia_Pokonechnykh" target="_blank" rel="noopener noreferrer"
-            data-i18n="contact.telegram">📱 Telegram</a>
-          <a href="https://www.instagram.com/do.you.speak.english/" target="_blank" rel="noopener noreferrer"
-            data-i18n="contact.instagram">📸 Instagram</a>
-        </div>
-        <p data-i18n="contact.p2">I reply personally — let's speak with confidence!</p>
+    <section class="section contact" id="contact">
+      <h2 data-i18n="contact.title">Ready to Start Learning?</h2>
+      <p data-i18n="contact.lead">Let's talk about your goals and how we can achieve them together. Reach out today!</p>
+      <div class="social-links">
+        <a href="https://wa.me/59899485044?text=Привет%20Юля%20👋%20Хочу%20начать%20уроки!" target="_blank" rel="noopener noreferrer">
+          💬 WhatsApp
+        </a>
+        <a href="https://www.instagram.com/do.you.speak.english/" target="_blank" rel="noopener noreferrer">
+          📸 Instagram
+        </a>
+        <a href="https://t.me/Julia_Pokonechnykh" target="_blank" rel="noopener noreferrer">
+          📱 Telegram
+        </a>
       </div>
     </section>
+
   </main>
 
-  <a href="https://wa.me/59899485044" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
-    aria-label="WhatsApp">💬</a>
-
   <footer class="footer">
-    <p data-i18n="footer.text">&copy; 2026 Julia — English &amp; Russian Teacher, Montevideo, Uruguay</p>
+    <p>&copy; 2024 Julia Pokonechnykh. All rights reserved. Made with ❤️ for language lovers.</p>
   </footer>
 
   <noscript>
     <div class="seo-noscript">
-      <p>Julia is a highly qualified English and Russian teacher in Montevideo, Uruguay. Online and offline lessons,
-        English conversation club. Contact: Telegram @Julia_Pokonechnykh, Instagram @do.you.speak.english</p>
+      <h1>Julia — English &amp; Russian Tutor in Montevideo</h1>
+      <p>Experience English teacher offering online and offline lessons for all levels. Specializing in English for IT professionals and interview preparation. Also teaches Russian as a foreign language.</p>
+      <p>Contact: WhatsApp +598 99 485 044 | Instagram @do.you.speak.english | Telegram @Julia_Pokonechnykh</p>
     </div>
   </noscript>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://juliaenglish.vercel.app/#person",
-        "name": "Julia Pokonechnykh",
-        "jobTitle": "English and Russian Language Teacher",
-        "url": "https://juliaenglish.vercel.app/",
-        "image": "https://juliaenglish.vercel.app/foto.jpg",
-        "description": "Highly qualified English and Russian teacher offering online and offline lessons in Montevideo, Uruguay.",
-        "knowsLanguage": ["en", "ru", "es", "pt"],
-        "sameAs": [
-          "https://t.me/Julia_Pokonechnykh",
-          "https://www.instagram.com/do.you.speak.english/"
-        ]
-      },
-      {
-        "@type": "LocalBusiness",
-        "@id": "https://juliaenglish.vercel.app/#business",
-        "name": "Julia — English & Russian Teacher",
-        "description": "English and Russian language lessons in Montevideo, Uruguay. Online and in-person. Conversation club.",
-        "url": "https://juliaenglish.vercel.app/",
-        "image": "https://juliaenglish.vercel.app/foto.jpg",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Montevideo",
-          "addressCountry": "UY"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": -34.9011,
-          "longitude": -56.1645
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Montevideo" },
-          { "@type": "Country", "name": "Uruguay" }
-        ],
-        "priceRange": "$$",
-        "sameAs": [
-          "https://t.me/Julia_Pokonechnykh",
-          "https://www.instagram.com/do.you.speak.english/"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Where do you teach English in Montevideo?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "I offer offline English lessons in Montevideo, Uruguay, as well as online lessons via Google Meet or Telegram."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you teach Russian too?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, I teach both English as a foreign language and Russian for levels A1–B2, online and offline in Montevideo."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I join the conversation club?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The English conversation club is launching soon. Follow Instagram @do.you.speak.english or Telegram @Julia_Pokonechnykh for details."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
-
-  <script>
-    const langButtons = Array.from(document.querySelectorAll('.lang-btn'));
-    const i18nNodes = Array.from(document.querySelectorAll('[data-i18n]'));
-
-    const seoMeta = {
-      en: {
-        title: 'English & Russian Teacher in Montevideo, Uruguay — Julia | Online & Offline Lessons',
-        description: 'Experienced English and Russian teacher in Montevideo, Uruguay. Online and in-person lessons, conversation club starting soon. Levels A1–B2.'
-      },
-      es: {
-        title: 'Profesora de Inglés y Ruso en Montevideo, Uruguay — Julia | Clases Online y Presenciales',
-        description: 'Profesora de inglés y ruso con amplia experiencia en Montevideo, Uruguay. Clases online y presenciales, club de conversación. Niveles A1–B2.'
-      },
-      pt: {
-        title: 'Professora de Inglês e Russo em Montevidéu, Uruguai — Julia | Aulas Online e Presenciais',
-        description: 'Professora de inglês e russo altamente qualificada em Montevidéu, Uruguai. Aulas online e presenciais, clube de conversação. Níveis A1–B2.'
-      },
-      ru: {
-        title: 'Репетитор английского языка онлайн — Юлия | Уроки для IT и релокации',
-        description: 'Опытный репетитор английского языка для взрослых и IT-специалистов. Индивидуальные онлайн-уроки, подготовка к международным собеседованиям и разговорный клуб. Удобный график для Европы и СНГ.'
-      }
-    };
-
-    const translations = {
-      en: {
-        'nav.about': 'About', 'nav.teaching': 'Teaching', 'nav.club': 'Conversation Club',
-        'nav.format': 'Format', 'nav.advantages': 'Why Me', 'nav.testimonials': 'Reviews',
-        'nav.faq': 'FAQ', 'nav.contact': 'Contact', 'nav.language': 'Language',
-        'hero.badge': '📍 Montevideo, Uruguay',
-        'hero.title': 'English & Russian Teacher — Julia',
-        'hero.sub': 'Individual lessons for adults and IT professionals. Interview prep, relocation support, and real speaking practice from day one.',
-        'hero.feature1': '🎓 Qualified Teacher',
-        'hero.feature2': '💻 English for IT & Relocation',
-        'hero.feature3': '🗣️ Speaking Practice from Day 1',
-        'hero.card.name': 'Julia Pokonechnykh',
-        'hero.card.role': 'EFL & RFL Teacher',
-        'hero.btn.whatsapp': '💬 WhatsApp',
-        'hero.btn.contact': 'Contact Me', 'hero.btn.club': 'Conversation Club',
-        'about.title': 'About Julia', 'about.lead': 'Highly qualified English and Russian language teacher',
-        'about.p1': "<strong>Hello! I'm Julia (Iuliia), an experienced English and Russian teacher.</strong>",
-        'about.p2': 'I teach English as a foreign language (EFL) and Russian as a foreign language (RFL) for all levels — online and in person. My goal is to help you speak naturally, confidently, and with pleasure.',
-        'about.p3': "I work with adults and teenagers aged 14+. Whether you're a beginner or want to improve fluency, I'll guide you in a warm, supportive atmosphere.",
-        'teaching.title': 'What I Teach', 'teaching.lead': 'English as a foreign language and Russian — individual lessons tailored to your goals',
-        'teaching.english.title': '🇬🇧 English (EFL)', 'teaching.english.p': 'Conversational English for everyday life, work, travel, and exams. Communicative method — you speak from day one, grammar comes naturally through practice.',
-        'teaching.russian.title': '🇷🇺 Russian (RFL)', 'teaching.russian.p': 'Russian as a foreign language for beginners and intermediate learners. Ideal for English and Spanish speakers who want to learn Russian with a patient, structured approach.',
-        'teaching.method.title': '🎯 Communicative Method', 'teaching.method.p': 'Real conversations, not boring drills. You practice speaking in every lesson.',
-        'teaching.individual.title': '👤 Personal Approach', 'teaching.individual.p': 'Lessons adapted to your level, goals, and schedule — online or offline.',
-        'teaching.atmosphere.title': '😊 Friendly Atmosphere', 'teaching.atmosphere.p': 'A safe space where you never get scolded for mistakes — errors are a natural step on the road to fluency.',
-        'teaching.levels.title': 'Levels A1 – B2',
-        'club.title': 'English Conversation Club', 'club.lead': 'Launching soon — online and offline in Montevideo',
-        'club.intro': "I'm starting a <strong>conversation club</strong> for English learners who want more speaking practice in a relaxed, social setting.",
-        'club.online.title': '💻 Online Club', 'club.online.p': 'Join from anywhere. Practice English with other learners in a friendly group session via video call.',
-        'club.offline.title': '🏙️ Offline in Montevideo', 'club.offline.p': 'Meet in person in Montevideo. Chat in English, discuss interesting topics, and build confidence together.',
-        'club.details': 'Schedule, pricing, and registration details are posted on my Instagram and Telegram — follow the links below to stay updated!',
-        'club.btn.instagram': '📸 Instagram', 'club.btn.telegram': '📱 Telegram',
-        'format.title': 'Lesson Format', 'format.lead': 'Flexible options — learn online or meet in person',
-        'format.online.title': 'Online Lessons', 'format.online.p': "Via Google Meet or Telegram. Perfect if you're anywhere in Uruguay or abroad.",
-        'format.offline.title': 'Offline in Montevideo', 'format.offline.p': 'Face-to-face lessons for those who prefer in-person learning.',
-        'format.languages.title': 'English & Russian', 'format.languages.p': 'One teacher, two languages. Study English or Russian — or both.',
-        'advantages.title': 'Why Choose Me',
-        'advantages.cert.title': 'Highly Qualified Teacher', 'advantages.cert.p': 'Extensive experience and ongoing professional development.',
-        'advantages.conv.title': 'Conversation-Focused', 'advantages.conv.p': 'Maximum speaking time. Natural grammar through real communication.',
-        'advantages.local.title': '🎥 Real-Life Content', 'advantages.local.p': 'Music, films, series and books as learning tools — vocabulary and grammar that actually stick.',
-        'advantages.bilingual.title': 'English (EFL) & Russian (RFL)', 'advantages.bilingual.p': 'English as a Foreign Language and Russian as a Foreign Language — one teacher, two languages, the same caring and structured approach.',
-        'advantages.flexible.title': '📅 Flexible Schedule', 'advantages.flexible.p': 'Choose the time slots that work best for you. A convenient timetable that fits your life — not the other way around.',
-        'advantages.progress.title': '📈 Visible Progress', 'advantages.progress.p': 'Regular feedback and clear milestones so you can see your improvement lesson by lesson.',
-        'testimonials.title': 'Student Reviews',
-        'testimonials.s1.name': 'Mikhail', 'testimonials.s1.level': ' — A2 → B1', 'testimonials.s1.text': '"I used to understand maybe 60% of English articles and guess the rest. After three months with Julia I\'m at 90%+ and finally stopped being scared of English docs at work."',
-        'testimonials.s2.name': 'Karina', 'testimonials.s2.level': ' — A1 → A2', 'testimonials.s2.text': '"When someone spoke English to me I just nodded and smiled, understanding nothing lol. Now I actually get the meaning and can reply. Julia explains things so they click right away."',
-        'testimonials.s3.name': 'Dima', 'testimonials.s3.level': ' — B1', 'testimonials.s3.text': '"Was preparing for a technical interview at a foreign company. Julia drilled me through every conversation scenario. Result: got the offer. Recommend without reservations."',
-        'faq.title': 'Frequently Asked Questions',
-        'faq.q1': 'Where do you teach English in Montevideo?', 'faq.a1': 'I offer offline English lessons in Montevideo, Uruguay, as well as online lessons via Google Meet or Telegram for students anywhere in the world.',
-        'faq.q2': 'Do you teach Russian too?', 'faq.a2': 'Yes! I teach both English as a foreign language and Russian for levels A1–B2. Lessons are available online and offline.',
-        'faq.q3': 'How do I join the conversation club?', 'faq.a3': 'The English conversation club is launching soon with online and offline sessions. Follow me on Instagram or Telegram for schedule and registration details.',
-        'faq.q4': 'What levels do you accept?', 'faq.a4': 'I work with beginners through upper-intermediate learners (A1–B2), both adults and teenagers from 14 years old.',
-        'faq.q5': 'How can I book a lesson?', 'faq.a5': 'Feel free to reach out in any way that\'s convenient for you — all contact options are available in the Contacts section below.',
-        'contact.title': "Let's Start Learning!", 'contact.p1': 'Ready to start English or Russian lessons? Reach out — I\'ll be happy to help!',
-        'contact.telegram': '📱 Telegram', 'contact.instagram': '📸 Instagram',
-        'contact.p2': "I reply personally — let's speak with confidence!",
-        'footer.text': '© 2026 Julia — English & Russian Teacher, Montevideo, Uruguay'
-      },
-      es: {
-        'nav.about': 'Sobre mí', 'nav.teaching': 'Enseñanza', 'nav.club': 'Club de conversación',
-        'nav.format': 'Formato', 'nav.advantages': 'Por qué yo', 'nav.testimonials': 'Reseñas',
-        'nav.faq': 'Preguntas', 'nav.contact': 'Contacto', 'nav.language': 'Idioma',
-        'hero.badge': '📍 Montevideo, Uruguay',
-        'hero.title': 'Profesora de Inglés y Ruso — Julia',
-        'hero.sub': 'Clases individuales para adultos y profesionales de IT. Preparación para entrevistas, reubicación y práctica oral desde el primer día.',
-        'hero.feature1': '🎓 Profesora Cualificada',
-        'hero.feature2': '💻 Inglés para IT y Reubicación',
-        'hero.feature3': '🗣️ Práctica Oral desde el Día 1',
-        'hero.card.name': 'Julia Pokonechnykh',
-        'hero.card.role': 'Profesora EFL y RFL',
-        'hero.btn.whatsapp': '💬 WhatsApp',
-        'hero.btn.contact': 'Contactar', 'hero.btn.club': 'Club de conversación',
-        'about.title': 'Sobre Julia', 'about.lead': 'Profesora altamente cualificada de inglés y ruso',
-        'about.p1': '<strong>¡Hola! Soy Julia, profesora de inglés y ruso con amplia experiencia.</strong>',
-        'about.p2': 'Enseño inglés como lengua extranjera (EFL) y ruso como lengua extranjera (RFL) para todos los niveles — online y presencial. Mi objetivo es que hables con naturalidad y confianza.',
-        'about.p3': 'Trabajo con adultos y adolescentes desde 14 años. Te ayudo a empezar o a mejorar tu fluidez en un ambiente cálido y de apoyo.',
-        'teaching.title': 'Qué enseño', 'teaching.lead': 'Inglés como lengua extranjera y ruso — clases individuales adaptadas a tus metas',
-        'teaching.english.title': '🇬🇧 Inglés (EFL)', 'teaching.english.p': 'Inglés conversacional para la vida diaria, trabajo, viajes y exámenes. Método comunicativo — hablas desde el primer día.',
-        'teaching.russian.title': '🇷🇺 Ruso (RFL)', 'teaching.russian.p': 'Ruso como lengua extranjera para principiantes e intermedios. Ideal para hablantes de inglés y español que quieren aprender ruso con paciencia y estructura.',
-        'teaching.method.title': '🎯 Método comunicativo', 'teaching.method.p': 'Conversaciones reales, no ejercicios aburridos. Practicas hablar en cada clase.',
-        'teaching.individual.title': '👤 Enfoque personal', 'teaching.individual.p': 'Clases adaptadas a tu nivel, metas y horario — online o presencial.',
-        'teaching.atmosphere.title': '😊 Ambiente amigable', 'teaching.atmosphere.p': 'Un espacio seguro donde nunca te regañarán por tus errores — equivocarse es un paso natural hacia la fluidez.',
-        'teaching.levels.title': 'Niveles A1 – B2',
-        'club.title': 'Club de Conversación en Inglés', 'club.lead': 'Próximamente — online y presencial en Montevideo',
-        'club.intro': 'Estoy lanzando un <strong>club de conversación</strong> para quienes quieren más práctica oral en un ambiente relajado y social.',
-        'club.online.title': '💻 Club Online', 'club.online.p': 'Únete desde cualquier lugar. Practica inglés con otros estudiantes por videollamada.',
-        'club.offline.title': '🏙️ Presencial en Montevideo', 'club.offline.p': 'Encuentros presenciales en Montevideo. Charla en inglés y gana confianza en grupo.',
-        'club.details': 'Horarios, precios e inscripción se publican en Instagram y Telegram — ¡sígueme para estar al día!',
-        'club.btn.whatsapp': '💬 WhatsApp', 'club.btn.instagram': '📸 Instagram', 'club.btn.telegram': '📱 Telegram',
-        'format.title': 'Formato de clases', 'format.lead': 'Opciones flexibles — aprende online o en persona',
-        'format.online.title': 'Clases online', 'format.online.p': 'Por Google Meet o Telegram. Ideal en Uruguay o desde el extranjero.',
-        'format.offline.title': 'Presencial en Montevideo', 'format.offline.p': 'Clases cara a cara para quienes prefieren lo presencial.',
-        'format.languages.title': 'Inglés y Ruso', 'format.languages.p': 'Una profesora, dos idiomas. Estudia inglés o ruso — o ambos.',
-        'advantages.title': 'Por qué elegirme',
-        'advantages.cert.title': 'Profesora altamente cualificada', 'advantages.cert.p': 'Amplia experiencia y formación profesional continua.',
-        'advantages.conv.title': 'Enfoque conversacional', 'advantages.conv.p': 'Máxima práctica oral. Gramática natural a través de la comunicación.',
-        'advantages.local.title': '🎥 Contenido real', 'advantages.local.p': 'Música, películas, series y libros como herramientas de aprendizaje — vocabulario y gramática que de verdad se quedan.',
-        'advantages.bilingual.title': 'Inglés (EFL) & Ruso (RFL)', 'advantages.bilingual.p': 'Inglés como lengua extranjera y ruso como lengua extranjera — una profesora, dos idiomas, el mismo enfoque cercano y estructurado.',
-        'advantages.flexible.title': '📅 Horario flexible', 'advantages.flexible.p': 'Elige los horarios que mejor te convengan. Un calendario adaptado a tu vida — no al revés.',
-        'advantages.progress.title': '📈 Progreso visible', 'advantages.progress.p': 'Retroalimentación regular y objetivos claros para que veas tu mejora lecção a lecção.',
-        'testimonials.title': 'Reseñas de estudiantes',
-        'testimonials.s1.name': 'Mikhail', 'testimonials.s1.level': ' — A2 → B1', 'testimonials.s1.text': '"Antes entendia un 60% de los textos en inglés y adivinaba el resto. Después de tres meses con Julia entiendo el 90%+ y ya no le tengo miedo a los documentos del trabajo."',
-        'testimonials.s2.name': 'Karina', 'testimonials.s2.level': ' — A1 → A2', 'testimonials.s2.text': '"Cuando me hablaban en inglés solo asentia y sonreia sin entender nada jaja. Ahora capto el significado y puedo responder. Julia explica de una forma que se entiende enseguida."',
-        'testimonials.s3.name': 'Dima', 'testimonials.s3.level': ' — B1', 'testimonials.s3.text': '"Me preparaba para una entrevista técnica en empresa extranjera. Julia me hizo practicar todos los escenarios posibles. Resultado: conseguí la oferta. Lo recomiendo sin dudarlo."',
-        'faq.title': 'Preguntas frecuentes',
-        'faq.q1': '¿Dónde das clases de inglés en Montevideo?', 'faq.a1': 'Ofrezco clases presenciales en Montevideo, Uruguay, y también online por Google Meet o Telegram desde cualquier lugar.',
-        'faq.q2': '¿También enseñas ruso?', 'faq.a2': '¡Sí! Enseño inglés como lengua extranjera y ruso (A1–B2), online y presencial.',
-        'faq.q3': '¿Cómo me uno al club de conversación?', 'faq.a3': 'El club de conversación en inglés arranca pronto, online y presencial. Sígueme en Instagram o Telegram para horarios e inscripción.',
-        'faq.q4': '¿Qué niveles aceptas?', 'faq.a4': 'Trabajo con principiantes hasta upper-intermediate (A1–B2), adultos y adolescentes desde 14 años.',
-        'faq.q5': '¿Cómo reservo una clase?', 'faq.a5': 'Contáctame de la forma que más te convenga — todas las opciones de contacto están disponibles en la sección Contactos.',
-        'contact.title': '¡Empecemos a aprender!', 'contact.p1': '¿Listo para clases de inglés o ruso? ¡Contáctame y te ayudo a empezar!',
-        'contact.whatsapp': '💬 WhatsApp', 'contact.telegram': '📱 Telegram', 'contact.instagram': '📸 Instagram',
-        'contact.p2': 'Respondo personalmente — ¡hablemos con confianza!',
-        'footer.text': '© 2026 Julia — Profesora de Inglés y Ruso, Montevideo, Uruguay'
-      },
-      pt: {
-        'nav.about': 'Sobre mim', 'nav.teaching': 'Ensino', 'nav.club': 'Clube de conversação',
-        'nav.format': 'Formato', 'nav.advantages': 'Por que eu', 'nav.testimonials': 'Avaliações',
-        'nav.faq': 'Perguntas', 'nav.contact': 'Contato', 'nav.language': 'Idioma',
-        'hero.badge': '📍 Montevidéu, Uruguai',
-        'hero.title': 'Professora de Inglês e Russo em Montevidéu. Aulas Online e Presenciais para Adultos',
-        'hero.btn.whatsapp': '💬 WhatsApp',
-        'hero.sub': 'Aulas individuais de inglês e russo, online e presencial. Para adultos e profissionais de TI.',
-        'hero.btn.contact': 'Entrar em contato', 'hero.btn.club': 'Clube de conversação',
-        'about.title': 'Sobre Julia', 'about.lead': 'Professora altamente qualificada de inglês e russo',
-        'about.p1': '<strong>Olá! Sou Julia, professora de inglês e russo com vasta experiência.</strong>',
-        'about.p2': 'Ensino inglês como língua estrangeira (EFL) e russo como língua estrangeira (RFL) para todos os níveis — online e presencial. Meu objetivo é você falar com naturalidade e confiança.',
-        'about.p3': 'Trabalho com adultos e adolescentes a partir de 14 anos. Ajudo você a começar ou melhorar a fluência em um ambiente acolhedor.',
-        'teaching.title': 'O que ensino', 'teaching.lead': 'Inglês como língua estrangeira e russo — aulas individuais adaptadas aos seus objetivos',
-        'teaching.english.title': '🇬🇧 Inglês (EFL)', 'teaching.english.p': 'Inglês conversacional para o dia a dia, trabalho, viagens e exames. Método comunicativo — você fala desde o primeiro dia.',
-        'teaching.russian.title': '🇷🇺 Russo (RFL)', 'teaching.russian.p': 'Russo como língua estrangeira para iniciantes e intermediários. Ideal para falantes de inglês e espanhol que querem aprender russo com paciência e estrutura.',
-        'teaching.method.title': '🎯 Método comunicativo', 'teaching.method.p': 'Conversas reais, não exercícios chatos. Você pratica fala em cada aula.',
-        'teaching.individual.title': '👤 Abordagem pessoal', 'teaching.individual.p': 'Aulas adaptadas ao seu nível, metas e horário — online ou presencial.',
-        'teaching.atmosphere.title': '😊 Ambiente amigável', 'teaching.atmosphere.p': 'Um espaço seguro onde você nunca será repreendido por erros — errar é um passo natural no caminho para a fluência.',
-        'teaching.levels.title': 'Níveis A1 – B2',
-        'club.title': 'Clube de Conversação em Inglês', 'club.lead': 'Em breve — online e presencial em Montevidéu',
-        'club.intro': 'Estou lançando um <strong>clube de conversação</strong> para quem quer mais prática oral em um ambiente descontraído e social.',
-        'club.online.title': '💻 Clube Online', 'club.online.p': 'Participe de qualquer lugar. Pratique inglês com outros alunos por videoconferência.',
-        'club.offline.title': '🏙️ Presencial em Montevidéu', 'club.offline.p': 'Encontros presenciais em Montevidéu. Converse em inglês e ganhe confiança em grupo.',
-        'club.details': 'Horários, preços e inscrição são publicados no Instagram e Telegram — siga-me para ficar por dentro!',
-        'club.btn.whatsapp': '💬 WhatsApp', 'club.btn.instagram': '📸 Instagram', 'club.btn.telegram': '📱 Telegram',
-        'format.title': 'Formato das aulas', 'format.lead': 'Opções flexíveis — aprenda online ou presencialmente',
-        'format.online.title': 'Aulas online', 'format.online.p': 'Por Google Meet ou Telegram. Perfeito no Uruguai ou no exterior.',
-        'format.offline.title': 'Presencial em Montevidéu', 'format.offline.p': 'Aulas presenciais para quem prefere aprendizado ao vivo.',
-        'format.languages.title': 'Inglês e Russo', 'format.languages.p': 'Uma professora, dois idiomas. Estude inglês ou russo — ou ambos.',
-        'advantages.title': 'Por que me escolher',
-        'advantages.cert.title': 'Professora altamente qualificada', 'advantages.cert.p': 'Vasta experiência e desenvolvimento profissional contínuo.',
-        'advantages.conv.title': 'Foco na conversação', 'advantages.conv.p': 'Máximo tempo de fala. Gramática natural pela comunicação real.',
-        'advantages.local.title': '🎥 Conteúdo real', 'advantages.local.p': 'Música, filmes, séries e livros como ferramentas de aprendizagem — vocabulário e gramática que realmente ficam.',
-        'advantages.bilingual.title': 'Inglês (EFL) & Russo (RFL)', 'advantages.bilingual.p': 'Inglês como língua estrangeira e russo como língua estrangeira — uma professora, dois idiomas, a mesma abordagem acolhedora e estruturada.',
-        'advantages.flexible.title': '📅 Horário flexível', 'advantages.flexible.p': 'Escolha os horários que melhor funcionam para você. Um calendário que se encaixa na sua vida — não o contrário.',
-        'advantages.progress.title': '📈 Progresso visível', 'advantages.progress.p': 'Feedback regular e marcos claros para que você acompanhe sua evolução aula a aula.',
-        'testimonials.title': 'Avaliações de alunos',
-        'testimonials.s1.name': 'Anna', 'testimonials.s1.level': ' — A2 → B1', 'testimonials.s1.text': '"Julia me ajudou a superar o medo de falar inglês. Suas aulas são sempre interessantes e relaxadas."',
-        'testimonials.s2.name': 'Carlos', 'testimonials.s2.level': ' — A1 → A2', 'testimonials.s2.text': '"Ótima professora! Explicações claras e muita prática oral. Me sinto muito mais confiante agora."',
-        'testimonials.s3.name': 'Natalia', 'testimonials.s3.level': ' — B1', 'testimonials.s3.text': '"Sem exercícios chatos — só conversação real. Minha fala melhorou muito!"',
-        'faq.title': 'Perguntas frequentes',
-        'faq.q1': 'Onde você dá aulas de inglês em Montevidéu?', 'faq.a1': 'Ofereço aulas presenciais em Montevidéu, Uruguai, e também online por Google Meet ou Telegram de qualquer lugar.',
-        'faq.q2': 'Você também ensina russo?', 'faq.a2': 'Sim! Ensino inglês como língua estrangeira e russo (A1–B2), online e presencial.',
-        'faq.q3': 'Como entro no clube de conversação?', 'faq.a3': 'O clube de conversação em inglês começa em breve, online e presencial. Siga-me no Instagram ou Telegram para detalhes.',
-        'faq.q4': 'Quais níveis você aceita?', 'faq.a4': 'Trabalho com iniciantes até upper-intermediate (A1–B2), adultos e adolescentes a partir de 14 anos.',
-        'faq.q5': 'Como agendo uma aula?', 'faq.a5': 'Entre em contato da forma que for mais conveniente para você — todas as opções de contato estão disponíveis na seção Contatos abaixo.',
-        'contact.title': 'Vamos começar a aprender!', 'contact.p1': 'Pronto para começar as aulas de inglês ou russo? Entre em contato — terei prazer em ajudar!',
-        'contact.whatsapp': '💬 WhatsApp', 'contact.telegram': '📱 Telegram', 'contact.instagram': '📸 Instagram',
-        'contact.p2': 'Respondo pessoalmente — vamos falar com confiança!',
-        'footer.text': '© 2026 Julia — Professora de Inglês e Russo, Montevidéu, Uruguai'
-      },
-      ru: {
-        'nav.about': 'Обо мне', 'nav.teaching': 'Уроки', 'nav.club': 'Клуб',
-        'nav.format': 'Формат', 'nav.advantages': 'Почему я', 'nav.testimonials': 'Отзывы',
-        'nav.faq': 'Вопросы', 'nav.contact': 'Контакты', 'nav.language': 'Язык',
-        'hero.badge': '📍 Монтевидео, Уругвай',
-        'hero.title': 'Репетитор английского и русского языка — Юлия',
-        'hero.sub': 'Индивидуальные уроки для взрослых и IT-специалистов. Подготовка к собеседованиям, релокации и живое общение с первого урока.',
-        'hero.feature1': '🎓 Опытный преподаватель',
-        'hero.feature2': '💻 Английский для IT & Релокации',
-        'hero.feature3': '🗣️ Разговорная практика с 1 урока',
-        'hero.card.name': 'Юлия Поконечных',
-        'hero.card.role': 'Преподаватель EFL & RFL',
-        'hero.btn.whatsapp': '💬 WhatsApp',
-        'hero.btn.contact': 'Связаться', 'hero.btn.club': 'Разговорный клуб',
-        'about.title': 'О Юлии', 'about.lead': 'Высококвалифицированный преподаватель английского и русского языков',
-        'about.p1': '<strong>Привет! Я Юлия — опытный преподаватель английского и русского.</strong>',
-        'about.p2': 'Преподаю английский как иностранный (EFL) и русский как иностранный (RFL) для всех уровней — онлайн и очно. Моя цель — помочь вам говорить естественно, уверенно и с удовольствием.',
-        'about.p3': 'Работаю со взрослыми и подростками от 14 лет. Помогу начать с нуля или улучшить беглость для работы в международных компаниях и релокации.',
-        'teaching.title': 'Чему я учу', 'teaching.lead': 'Английский для IT, релокации и жизни — индивидуальные уроки под ваши цели',
-        'teaching.english.title': '🇬🇧 Английский для IT и жизни (EFL)', 'teaching.english.p': 'Разговорный английский для работы, прохождения собеседований в зарубежные компании, созвонов и путешествий. Коммуникативный метод — говорим с первого дня.',
-        'teaching.russian.title': '🇷🇺 Русский (RFL)', 'teaching.russian.p': 'Русский как иностранный для начинающих и продолжающих. Идеально для англо- и испаноговорящих, кто хочет учить русский терпеливо и системно.',
-        'teaching.method.title': '🎯 Коммуникативный метод', 'teaching.method.p': 'Живые разговоры, а не скучные упражнения. На каждом уроке — практика речи.',
-        'teaching.individual.title': '👤 Индивидуальный подход', 'teaching.individual.p': 'Уроки под ваш уровень, цели и расписание — онлайн или очно.',
-        'teaching.atmosphere.title': '😊 Дружелюбная атмосфера', 'teaching.atmosphere.p': 'Безопасная обстановка, где никто не ругает за ошибки — они неотъемлемая часть пути к свободной речи.',
-        'teaching.levels.title': 'Уровни A1 – B2',
-        'club.title': 'Разговорный клуб английского', 'club.lead': 'Скоро старт — онлайн и офлайн в Монтевидео',
-        'club.intro': 'Запускаю <strong>разговорный клуб</strong> для тех, кому нужно больше практики языка. <strong>Внимание: занятия проходят в ваше дневное и обеденное время (с 12:00 до 16:00 по Минску/Москве/Тбилиси/Лимасолу), что идеально подходит для совмещения с работой!</strong>',
-        'club.online.title': '💻 Онлайн-клуб', 'club.online.p': 'Присоединяйтесь из любой точки мира. Практикуйте английский с другими учениками по видеосвязи.',
-        'club.offline.title': '🏙️ Офлайн в Монтевидео', 'club.offline.p': 'Встречи очно в Монтевидео. Общайтесь на английском, обсуждайте интересные темы и набирайте уверенность.',
-        'club.details': 'Расписание, цены и запись — в Instagram и Telegram. Подписывайтесь, чтобы быть в курсе!',
-        'club.btn.whatsapp': '💬 WhatsApp', 'club.btn.instagram': '📸 Instagram', 'club.btn.telegram': '📱 Telegram',
-        'format.title': 'Формат занятий', 'format.lead': 'Гибкие варианты — онлайн или очно',
-        'format.online.title': 'Онлайн-уроки', 'format.online.p': 'Через Google Meet или Telegram. Подходит из любой точки Уругвая или мира.',
-        'format.offline.title': 'Офлайн в Монтевидео', 'format.offline.p': 'Очные уроки для тех, кто предпочитает живое общение.',
-        'format.languages.title': 'Английский и русский', 'format.languages.p': 'Один преподаватель, два языка. Учите английский или русский — или оба.',
-        'advantages.title': 'Почему выбирают меня',
-        'advantages.cert.title': 'Высококвалифицированный преподаватель', 'advantages.cert.p': 'Богатый опыт и постоянное профессиональное развитие.',
-        'advantages.conv.title': 'Упор на разговор', 'advantages.conv.p': 'Максимум практики речи. Грамматика через живое общение.',
-        'advantages.local.title': '🎥 Живой контент', 'advantages.local.p': 'Музыка, фильмы, сериалы и книги как инструмент обучения — лексика и грамматика, которые действительно запоминаются.',
-        'advantages.bilingual.title': 'Английский (EFL) & Русский (RFL)', 'advantages.bilingual.p': 'Английский как иностранный и русский как иностранный — один преподаватель, два языка, один заботливый и структурированный подход.',
-        'advantages.flexible.title': '📅 Гибкое расписание', 'advantages.flexible.p': 'Вы выбираете удобные слоты для занятий. Расписание строится под вашу жизнь — а не наоборот.',
-        'advantages.progress.title': '📈 Видимый прогресс', 'advantages.progress.p': 'Регулярная обратная связь и чёткие ориентиры — вы видите свой рост с каждым уроком.',
-        'testimonials.title': 'Отзывы учеников',
-        'testimonials.s1.name': 'Михаил', 'testimonials.s1.level': ' — A2 → B1', 'testimonials.s1.text': '"Читал статьи на английском и понимал слов 60%, остальное угадывал. После трёх месяцев с Юлей стал понимать 90%+ и наконец перестал бояться английских документов на работе."',
-        'testimonials.s2.name': 'Карина', 'testimonials.s2.level': ' — A1 → A2', 'testimonials.s2.text': '"Раньше когда со мной говорили по-английски я просто кивала и улыбалась, не понимая ни слова :) Сейчас улавливаю смысл и могу ответить. Юля объясняет так что доходит сразу."',
-        'testimonials.s3.name': 'Дима', 'testimonials.s3.level': ' — B1', 'testimonials.s3.text': '"Готовился к техническому интервью в зарубежную компанию. Юлия гоняла меня по разговорным сценариям. Итог: оффер получил. Рекомендую без оговорок."',
-        'faq.title': 'Частые вопросы',
-        'faq.q1': 'Где вы преподаёте английский в Монтевидео?', 'faq.a1': 'Провожу очные уроки в Монтевидео, Уругвай, а также онлайн через Google Meet или Telegram из любой точки мира.',
-        'faq.q2': 'Вы также преподаёте русский?', 'faq.a2': 'Да! Преподаю английский как иностранный и русский (A1–B2) — онлайн и очно.',
-        'faq.q3': 'Как записаться в разговорный клуб?', 'faq.a3': 'Разговорный клуб английского скоро стартует — онлайн и офлайн. Подробности в Instagram и Telegram.',
-        'faq.q4': 'Какие уровни вы принимаете?', 'faq.a4': 'Работаю с начинающими до upper-intermediate (A1–B2), взрослые и подростки от 14 лет.',
-        'faq.q5': 'Как записаться на урок?', 'faq.a5': 'Свяжитесь со мной в удобном для вас формате — все способы связи доступны в разделе Контакты ниже.',
-        'contact.title': 'Давайте начнём учиться!', 'contact.p1': 'Готовы начать уроки английского или русского? Свяжитесь — буду рада помочь!',
-        'contact.whatsapp': '💬 WhatsApp', 'contact.telegram': '📱 Telegram', 'contact.instagram': '📸 Instagram',
-        'contact.p2': 'Отвечаю лично — будем говорить уверенно!',
-        'footer.text': '© 2026 Юлия — преподаватель английского и русского, Монтевидео, Уругвай'
-      }
-    };
-
-    function detectLang() {
-      const stored = localStorage.getItem('lang');
-      if (stored && translations[stored]) return stored;
-      const browser = (navigator.language || navigator.userLanguage || 'en').split('-')[0].toLowerCase();
-      const map = { en: 'en', es: 'es', pt: 'pt', ru: 'ru' };
-      return map[browser] || 'en';
-    }
-
-    function applyTranslations(lang) {
-      const dict = translations[lang] || translations.en;
-      i18nNodes.forEach(node => {
-        const key = node.getAttribute('data-i18n');
-        if (dict[key]) node.innerHTML = dict[key];
-      });
-      const meta = seoMeta[lang] || seoMeta.en;
-      document.title = meta.title;
-      document.querySelector('meta[name="description"]').setAttribute('content', meta.description);
-    }
-
-    function setActiveLang(lang) {
-      langButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
-      document.documentElement.setAttribute('lang', lang);
-      localStorage.setItem('lang', lang);
-      applyTranslations(lang);
-    }
-
-    langButtons.forEach(btn => btn.addEventListener('click', () => setActiveLang(btn.dataset.lang)));
-    setActiveLang(detectLang());
-
-    document.getElementById('menu-toggle').addEventListener('change', function () {
-      document.body.classList.toggle('menu-open', this.checked);
-    });
-    document.querySelectorAll('.mobile-menu-content a').forEach(link => {
-      link.addEventListener('click', () => {
-        document.getElementById('menu-toggle').checked = false;
-        document.body.classList.remove('menu-open');
-      });
-    });
-  </script>
-
 </body>
 
 </html>
